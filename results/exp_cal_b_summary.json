@@ -1,0 +1,640 @@
+{
+  "baseline": 1.0,
+  "rows": [
+    {
+      "fault": "scale_zero",
+      "ftype": "scale_zero",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.6
+    },
+    {
+      "fault": "scale_zero",
+      "ftype": "scale_zero",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.5
+    },
+    {
+      "fault": "scale_zero",
+      "ftype": "scale_zero",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.5
+    },
+    {
+      "fault": "bad_image",
+      "ftype": "bad_image",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.9
+    },
+    {
+      "fault": "bad_image",
+      "ftype": "bad_image",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.8
+    },
+    {
+      "fault": "bad_image",
+      "ftype": "bad_image",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.9
+    },
+    {
+      "fault": "bad_resource",
+      "ftype": "bad_resource",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.9
+    },
+    {
+      "fault": "bad_resource",
+      "ftype": "bad_resource",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 30.2
+    },
+    {
+      "fault": "bad_resource",
+      "ftype": "bad_resource",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.8
+    },
+    {
+      "fault": "net_loss30",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 29.8
+    },
+    {
+      "fault": "net_loss30",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 50.2
+    },
+    {
+      "fault": "net_loss30",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 1.0,
+      "rel_faulted": 1.0,
+      "dispersion": 0.0,
+      "gate_class": "invalid",
+      "window_rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wall_s": 107.0
+    },
+    {
+      "fault": "net_loss60",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.111,
+      "rel_faulted": 0.111,
+      "dispersion": 0.4,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.4,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 137.9
+    },
+    {
+      "fault": "net_loss60",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.526,
+      "rel_faulted": 0.526,
+      "dispersion": 1.0,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        1.0,
+        0.8,
+        0.2,
+        0.0
+      ],
+      "wall_s": 187.6
+    },
+    {
+      "fault": "net_loss60",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.875,
+      "rel_faulted": 0.875,
+      "dispersion": 0.4,
+      "gate_class": "invalid",
+      "window_rates": [
+        1.0,
+        1.0,
+        0.6
+      ],
+      "wall_s": 119.5
+    },
+    {
+      "fault": "net_loss90",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 205.6
+    },
+    {
+      "fault": "net_loss90",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.034,
+      "rel_faulted": 0.034,
+      "dispersion": 0.2,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.2,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 205.9
+    },
+    {
+      "fault": "net_loss90",
+      "ftype": "net_loss",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 201.2
+    },
+    {
+      "fault": "net_delay",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.2
+    },
+    {
+      "fault": "net_delay",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.2
+    },
+    {
+      "fault": "net_delay",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.2
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.2
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.2
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 163.0
+    },
+    {
+      "fault": "cpu_stress",
+      "ftype": "cpu_stress",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 1.0,
+      "rel_faulted": 1.0,
+      "dispersion": 0.0,
+      "gate_class": "invalid",
+      "window_rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wall_s": 103.9
+    },
+    {
+      "fault": "cpu_stress",
+      "ftype": "cpu_stress",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 1.0,
+      "rel_faulted": 1.0,
+      "dispersion": 0.0,
+      "gate_class": "invalid",
+      "window_rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wall_s": 104.1
+    },
+    {
+      "fault": "cpu_stress",
+      "ftype": "cpu_stress",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 1.0,
+      "rel_faulted": 1.0,
+      "dispersion": 0.0,
+      "gate_class": "invalid",
+      "window_rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "wall_s": 103.6
+    },
+    {
+      "fault": "net_loss_pods",
+      "ftype": "net_loss_pods",
+      "service": "cartservice",
+      "rep": 0,
+      "sli_faulted": 0.611,
+      "rel_faulted": 0.611,
+      "dispersion": 1.0,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.8,
+        0.0,
+        1.0,
+        0.67
+      ],
+      "wall_s": 125.5
+    },
+    {
+      "fault": "net_loss_pods",
+      "ftype": "net_loss_pods",
+      "service": "cartservice",
+      "rep": 1,
+      "sli_faulted": 0.2,
+      "rel_faulted": 0.2,
+      "dispersion": 0.6,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.6,
+        0.4,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 209.5
+    },
+    {
+      "fault": "net_loss_pods",
+      "ftype": "net_loss_pods",
+      "service": "cartservice",
+      "rep": 2,
+      "sli_faulted": 0.429,
+      "rel_faulted": 0.429,
+      "dispersion": 1.0,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        1.0,
+        0.2,
+        0.0,
+        0.4
+      ],
+      "wall_s": 135.1
+    }
+  ],
+  "summary": {
+    "scale_zero": {
+      "n": 3,
+      "rel_mean": 0.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "bad_image": {
+      "n": 3,
+      "rel_mean": 0.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "bad_resource": {
+      "n": 3,
+      "rel_mean": 0.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "net_loss30": {
+      "n": 3,
+      "rel_mean": 0.333,
+      "rel_range": 1.0,
+      "sigma2_across": 0.3333,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 2,
+        "nondeterministic": 0,
+        "invalid": 1
+      }
+    },
+    "net_loss60": {
+      "n": 3,
+      "rel_mean": 0.504,
+      "rel_range": 0.764,
+      "sigma2_across": 0.1463,
+      "disp_mean": 0.6,
+      "gate_classes": {
+        "deterministic": 0,
+        "nondeterministic": 2,
+        "invalid": 1
+      }
+    },
+    "net_loss90": {
+      "n": 3,
+      "rel_mean": 0.011,
+      "rel_range": 0.034,
+      "sigma2_across": 0.0004,
+      "disp_mean": 0.067,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "net_delay": {
+      "n": 3,
+      "rel_mean": 0.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "net_delay4": {
+      "n": 3,
+      "rel_mean": 0.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 3,
+        "nondeterministic": 0,
+        "invalid": 0
+      }
+    },
+    "cpu_stress": {
+      "n": 3,
+      "rel_mean": 1.0,
+      "rel_range": 0.0,
+      "sigma2_across": 0.0,
+      "disp_mean": 0.0,
+      "gate_classes": {
+        "deterministic": 0,
+        "nondeterministic": 0,
+        "invalid": 3
+      }
+    },
+    "net_loss_pods": {
+      "n": 3,
+      "rel_mean": 0.413,
+      "rel_range": 0.411,
+      "sigma2_across": 0.0424,
+      "disp_mean": 0.867,
+      "gate_classes": {
+        "deterministic": 0,
+        "nondeterministic": 3,
+        "invalid": 0
+      }
+    }
+  }
+}

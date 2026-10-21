@@ -1,0 +1,248 @@
+{
+  "baseline": 1.0,
+  "alpha_tilde": 0.0556,
+  "fixed_test_design": {
+    "n": 11,
+    "k": 9,
+    "alpha_hat": 0.0327,
+    "beta_hat": 0.0896
+  },
+  "config": {
+    "fault": "scale_zero(replicas=0)",
+    "action": "flaky_restart(true Bernoulli per replay)",
+    "seed": 20260819,
+    "p0": 0.5,
+    "p1": 0.9,
+    "alpha": 0.05,
+    "beta": 0.1,
+    "k_max": 7,
+    "k_fixed": 5,
+    "pspec": "0.3:30,0.5:60,0.7:60,0.9:50"
+  },
+  "summary": {
+    "0.3": {
+      "n_manifested": 30,
+      "n_invalid": 0,
+      "p_hat": 0.3,
+      "p_hat_CI95": [
+        0.167,
+        0.479
+      ],
+      "iid_checks": {
+        "runs": 15,
+        "runs_z": 0.624,
+        "runs_p": 0.5329,
+        "lag1_autocorr": -0.1254
+      },
+      "real_verdicts": {
+        "sprt": {
+          "n_verdicts": 9,
+          "n_approve": 0,
+          "n_abstain": 0,
+          "approve_rate": 0.0,
+          "approve_CI95": [
+            0.0,
+            0.299
+          ],
+          "mean_n": 3.33
+        },
+        "majority5": {
+          "n_verdicts": 6,
+          "n_approve": 1,
+          "n_abstain": 0,
+          "approve_rate": 0.167,
+          "approve_CI95": [
+            0.03,
+            0.564
+          ],
+          "mean_n": 5.0
+        },
+        "fixed_test": {
+          "n_verdicts": 2,
+          "n_approve": 0,
+          "n_abstain": 0,
+          "approve_rate": 0.0,
+          "approve_CI95": [
+            0.0,
+            0.658
+          ],
+          "mean_n": 11.0
+        }
+      },
+      "bootstrap": {
+        "single": 0.3,
+        "majority5": 0.1671,
+        "fixed_test": 0.0008,
+        "sprt": 0.0022
+      }
+    },
+    "0.5": {
+      "n_manifested": 60,
+      "n_invalid": 0,
+      "p_hat": 0.617,
+      "p_hat_CI95": [
+        0.49,
+        0.729
+      ],
+      "iid_checks": {
+        "runs": 33,
+        "runs_z": 1.002,
+        "runs_p": 0.3165,
+        "lag1_autocorr": -0.1384
+      },
+      "real_verdicts": {
+        "sprt": {
+          "n_verdicts": 11,
+          "n_approve": 1,
+          "n_abstain": 5,
+          "approve_rate": 0.091,
+          "approve_CI95": [
+            0.016,
+            0.377
+          ],
+          "mean_n": 5.27
+        },
+        "majority5": {
+          "n_verdicts": 12,
+          "n_approve": 10,
+          "n_abstain": 0,
+          "approve_rate": 0.833,
+          "approve_CI95": [
+            0.552,
+            0.953
+          ],
+          "mean_n": 5.0
+        },
+        "fixed_test": {
+          "n_verdicts": 5,
+          "n_approve": 0,
+          "n_abstain": 0,
+          "approve_rate": 0.0,
+          "approve_CI95": [
+            0.0,
+            0.434
+          ],
+          "mean_n": 11.0
+        }
+      },
+      "bootstrap": {
+        "single": 0.6167,
+        "majority5": 0.7087,
+        "fixed_test": 0.1396,
+        "sprt": 0.0913
+      }
+    },
+    "0.7": {
+      "n_manifested": 60,
+      "n_invalid": 0,
+      "p_hat": 0.733,
+      "p_hat_CI95": [
+        0.61,
+        0.829
+      ],
+      "iid_checks": {
+        "runs": 27,
+        "runs_z": 0.847,
+        "runs_p": 0.3967,
+        "lag1_autocorr": -0.114
+      },
+      "real_verdicts": {
+        "sprt": {
+          "n_verdicts": 9,
+          "n_approve": 1,
+          "n_abstain": 5,
+          "approve_rate": 0.111,
+          "approve_CI95": [
+            0.02,
+            0.435
+          ],
+          "mean_n": 6.44
+        },
+        "majority5": {
+          "n_verdicts": 12,
+          "n_approve": 11,
+          "n_abstain": 0,
+          "approve_rate": 0.917,
+          "approve_CI95": [
+            0.646,
+            0.985
+          ],
+          "mean_n": 5.0
+        },
+        "fixed_test": {
+          "n_verdicts": 5,
+          "n_approve": 2,
+          "n_abstain": 0,
+          "approve_rate": 0.4,
+          "approve_CI95": [
+            0.118,
+            0.769
+          ],
+          "mean_n": 11.0
+        }
+      },
+      "bootstrap": {
+        "single": 0.7333,
+        "majority5": 0.8769,
+        "fixed_test": 0.4046,
+        "sprt": 0.212
+      }
+    },
+    "0.9": {
+      "n_manifested": 50,
+      "n_invalid": 0,
+      "p_hat": 1.0,
+      "p_hat_CI95": [
+        0.929,
+        1.0
+      ],
+      "iid_checks": {
+        "runs": 1,
+        "runs_z": 0.0,
+        "runs_p": 1.0,
+        "lag1_autocorr": 0.0
+      },
+      "real_verdicts": {
+        "sprt": {
+          "n_verdicts": 10,
+          "n_approve": 10,
+          "n_abstain": 0,
+          "approve_rate": 1.0,
+          "approve_CI95": [
+            0.722,
+            1.0
+          ],
+          "mean_n": 5.0
+        },
+        "majority5": {
+          "n_verdicts": 10,
+          "n_approve": 10,
+          "n_abstain": 0,
+          "approve_rate": 1.0,
+          "approve_CI95": [
+            0.722,
+            1.0
+          ],
+          "mean_n": 5.0
+        },
+        "fixed_test": {
+          "n_verdicts": 4,
+          "n_approve": 4,
+          "n_abstain": 0,
+          "approve_rate": 1.0,
+          "approve_CI95": [
+            0.51,
+            1.0
+          ],
+          "mean_n": 11.0
+        }
+      },
+      "bootstrap": {
+        "single": 1.0,
+        "majority5": 1.0,
+        "fixed_test": 1.0,
+        "sprt": 1.0
+      }
+    }
+  }
+}

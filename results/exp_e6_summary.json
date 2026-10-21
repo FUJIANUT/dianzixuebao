@@ -1,0 +1,138 @@
+{
+  "baseline": 1.0,
+  "alpha_tilde": 0.0556,
+  "config": {
+    "fault": "net_loss_pods",
+    "rate": 60,
+    "svc": "productcatalogservice",
+    "action": "flaky_restart(true Bernoulli)",
+    "seed": 20260820,
+    "p0": 0.5,
+    "p1": 0.9,
+    "alpha": 0.05,
+    "beta": 0.1,
+    "k_max": 7,
+    "samples": 12,
+    "action_settle": 30,
+    "measurement": "settled_always",
+    "spec": "0.5:sprt:12,0.5:sprtp:12,0.5:single:6,0.9:sprt:7,0.9:sprtp:7,0.9:single:4"
+  },
+  "summary": {
+    "0.5/single": {
+      "n": 6,
+      "n_approve": 1,
+      "approve_rate": 0.167,
+      "approve_CI95": [
+        0.03,
+        0.564
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "single_hold": 6
+      },
+      "first_gate": {
+        "null": 6
+      },
+      "mean_replays": 1.0,
+      "mean_wall_s": 199.7
+    },
+    "0.5/sprt": {
+      "n": 12,
+      "n_approve": 2,
+      "approve_rate": 0.167,
+      "approve_CI95": [
+        0.047,
+        0.448
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "sequential_sprt": 6,
+        "single_gated": 6
+      },
+      "first_gate": {
+        "nondeterministic": 6,
+        "deterministic": 6
+      },
+      "mean_replays": 2.33,
+      "mean_wall_s": 551.4
+    },
+    "0.5/sprtp": {
+      "n": 12,
+      "n_approve": 0,
+      "approve_rate": 0.0,
+      "approve_CI95": [
+        0.0,
+        0.243
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "single_gated_confirmed": 4,
+        "sequential_sprt": 8
+      },
+      "first_gate": {
+        "deterministic": 8,
+        "nondeterministic": 4
+      },
+      "mean_replays": 2.5,
+      "mean_wall_s": 628.4
+    },
+    "0.9/single": {
+      "n": 4,
+      "n_approve": 1,
+      "approve_rate": 0.25,
+      "approve_CI95": [
+        0.046,
+        0.699
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "single_hold": 4
+      },
+      "first_gate": {
+        "null": 4
+      },
+      "mean_replays": 1.0,
+      "mean_wall_s": 226.6
+    },
+    "0.9/sprt": {
+      "n": 7,
+      "n_approve": 0,
+      "approve_rate": 0.0,
+      "approve_CI95": [
+        0.0,
+        0.354
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "sequential_sprt": 3,
+        "single_gated": 4
+      },
+      "first_gate": {
+        "nondeterministic": 3,
+        "deterministic": 4
+      },
+      "mean_replays": 1.71,
+      "mean_wall_s": 493.6
+    },
+    "0.9/sprtp": {
+      "n": 7,
+      "n_approve": 0,
+      "approve_rate": 0.0,
+      "approve_CI95": [
+        0.0,
+        0.354
+      ],
+      "n_abstain": 0,
+      "modes": {
+        "sequential_sprt": 6,
+        "single_gated_confirmed": 1
+      },
+      "first_gate": {
+        "nondeterministic": 3,
+        "deterministic": 4
+      },
+      "mean_replays": 2.57,
+      "mean_wall_s": 636.8
+    }
+  }
+}

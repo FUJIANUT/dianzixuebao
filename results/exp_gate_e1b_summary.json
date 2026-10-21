@@ -1,0 +1,189 @@
+{
+  "baseline": 1.0,
+  "rows": [
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "productcatalogservice",
+      "rep": 0,
+      "sli_faulted": 0.5,
+      "rel_faulted": 0.5,
+      "dispersion": 0.4,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.6,
+        0.6,
+        0.2
+      ],
+      "wall_s": 90.8
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "productcatalogservice",
+      "rep": 1,
+      "sli_faulted": 0.231,
+      "rel_faulted": 0.231,
+      "dispersion": 0.6,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.6,
+        0.0,
+        0.0
+      ],
+      "wall_s": 75.7
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "productcatalogservice",
+      "rep": 2,
+      "sli_faulted": 0.714,
+      "rel_faulted": 0.714,
+      "dispersion": 0.8,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        1.0,
+        0.2,
+        1.0
+      ],
+      "wall_s": 101.1
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "productcatalogservice",
+      "rep": 3,
+      "sli_faulted": 0.714,
+      "rel_faulted": 0.714,
+      "dispersion": 0.4,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.6,
+        0.6,
+        1.0
+      ],
+      "wall_s": 113.5
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "productcatalogservice",
+      "rep": 4,
+      "sli_faulted": 0.5,
+      "rel_faulted": 0.5,
+      "dispersion": 0.6,
+      "gate_class": "nondeterministic",
+      "window_rates": [
+        0.8,
+        0.2,
+        0.4
+      ],
+      "wall_s": 100.5
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "currencyservice",
+      "rep": 0,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 136.9
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "currencyservice",
+      "rep": 1,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 116.3
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "currencyservice",
+      "rep": 2,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 116.5
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "currencyservice",
+      "rep": 3,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 116.3
+    },
+    {
+      "fault": "net_delay4",
+      "ftype": "net_delay",
+      "service": "currencyservice",
+      "rep": 4,
+      "sli_faulted": 0.0,
+      "rel_faulted": 0.0,
+      "dispersion": 0.0,
+      "gate_class": "deterministic",
+      "window_rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "wall_s": 131.3
+    }
+  ],
+  "summary": {
+    "net_delay4": {
+      "n": 10,
+      "rel_mean": 0.266,
+      "rel_range": 0.714,
+      "sigma2_across": 0.0962,
+      "disp_mean": 0.28,
+      "gate_classes": {
+        "deterministic": 5,
+        "nondeterministic": 5,
+        "invalid": 0
+      }
+    }
+  }
+}

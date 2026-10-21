@@ -1,0 +1,3 @@
+# 实验脚本（tools/、src/）与分析脚本（analysis/）仅依赖 Python 3.10+ 标准库，并通过子进程调用 kubectl。
+# 可选依赖：
+pytest>=7.0          # tests/
